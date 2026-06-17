@@ -1,0 +1,11 @@
+# Data files (too large for git — download from Kaggle)
+data/*.csv
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp

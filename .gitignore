@@ -1,11 +1,14 @@
-# Data files (too large for git — download from Kaggle)
-data/*.csv
+# Ignore large raw data files
+data/raw/
+*.zip
 
-# OS files
+# Ignore system files
 .DS_Store
 Thumbs.db
 
-# Editor
+# Ignore editor files
 .vscode/
 .idea/
-*.swp
+
+# Ignore logs
+*.log
